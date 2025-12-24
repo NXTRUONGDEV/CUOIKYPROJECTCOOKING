@@ -1,0 +1,82 @@
+.detail-main-img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.comment-item {
+  background: #fffdf8;
+  border-left: 5px solid #ff6f61;
+}
+
+.badge {
+  font-size: 14px;
+}
+/* Gạch ngang nguyên liệu khi checkbox được tích */
+.form-check-input:checked + .form-check-label {
+  text-decoration: line-through;
+  color: #888 !important;
+  font-style: italic;
+}
+
+/* Hiệu ứng focus cho checkbox màu đỏ/cam giống chủ đề */
+.form-check-input:checked {
+  background-color: #ff6f61;
+  border-color: #ff6f61;
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(255, 111, 97, 0.25);
+  border-color: #ff6f61;
+}
+
+/* Bo góc cho phần list-group */
+.list-group-item {
+  transition: all 0.2s ease;
+}
+
+.list-group-item:hover {
+  padding-left: 5px; /* Nhích nhẹ sang phải khi hover */
+}
+/* Slider Dots */
+/* Media Slider Dots */
+.dot {
+  width: 10px; height: 10px; background: rgba(255,255,255,0.4);
+  border-radius: 50%; cursor: pointer; transition: 0.3s;
+}
+.dot.active { background: #fff; width: 25px; border-radius: 10px; }
+
+/* Info Badges */
+.badge-info-custom {
+  padding: 8px 18px; border-radius: 50px; font-weight: 600; font-size: 0.95rem;
+}
+.bg-warning-light { background: #fff8e1; }
+.bg-info-light { background: #e0f7fa; }
+.bg-danger-light { background: #ffebee; }
+
+/* Author Box */
+.avatar-circle {
+  width: 50px; height: 50px; background: #dc3545; color: white;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-weight: bold; font-size: 1.3rem;
+}
+
+/* Ingredients */
+.bg-light-orange { background-color: #fffaf6; }
+.clickable-label { cursor: pointer; transition: 0.2s; }
+.form-check-input:checked + .clickable-label {
+  text-decoration: line-through; color: #aaa; font-style: italic;
+}
+.form-check-input:checked { background-color: #dc3545; border-color: #dc3545; }
+
+/* Step Circle */
+.step-circle {
+  width: 40px; height: 40px; background: #dc3545; color: white;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-weight: bold; flex-shrink: 0; font-size: 1.1rem;
+  box-shadow: 0 4px 8px rgba(220, 53, 69, 0.2);
+}
+
+/* Comment Box */
+.comment-item-box { transition: 0.3s; }
+.comment-item-box:hover { transform: translateX(5px); }
