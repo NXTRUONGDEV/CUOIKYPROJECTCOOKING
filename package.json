@@ -1,0 +1,18 @@
+{
+  "name": "cooking-blog",
+  "version": "1.0.0",
+  "description": "Cooking Blog Platform",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "both": "concurrently \"npm run server\" \"npm run client\"",
+    "setup-test-data": "cd backend && node setup-test-data.js",
+    "test-admin": "cd backend && node test-admin-api.js"
+  },
+  "keywords": ["blog", "cooking", "recipes"],
+  "author": "",
+  "license": "ISC"
+}
